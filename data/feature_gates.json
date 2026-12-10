@@ -2400,7 +2400,7 @@
     "testnet_activation_epoch": 1093,
     "devnet_activation_epoch": 1222,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1110,
     "description": null
   },
   {
