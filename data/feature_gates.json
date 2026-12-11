@@ -1854,7 +1854,7 @@
     "testnet_activation_epoch": 1097,
     "devnet_activation_epoch": 1224,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1111,
     "description": ""
   },
   {
@@ -2647,6 +2647,240 @@
     ],
     "min_agave_versions": [
       "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": null
+  },
+  {
+    "key": "2nMPTaaS3Y2DJAyfMxzYskvn3r16zduat8gHuDfhbgRf",
+    "title": "SIMD-0290: Relax block constraint requiring valid fee-payer",
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0290-relax-fee-payer-constraint.md"
+    ],
+    "simds": [
+      "0290"
+    ],
+    "owners": [
+      "2501babe"
+    ],
+    "min_agave_versions": [
+      "v4.5.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": null
+  },
+  {
+    "key": "eQawdFmPYtusoXybbD8yMAh2rK7ZtaFseYYTfeEvzK5",
+    "title": "SIMD-0504: Stricter shred validation",
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0504-stricter-shred-validation.md"
+    ],
+    "simds": [
+      "0504"
+    ],
+    "owners": [
+      "alexpyattaev"
+    ],
+    "min_agave_versions": [
+      "v4.5.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": null
+  },
+  {
+    "key": "AYZjUfsbjAnFmSAypngzFpYkHr6DbNU5WrJC6RXr6uDx",
+    "title": "SIMD-0529: big_integer mod_exp syscall",
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0529-big-integer-modexp-syscall.md"
+    ],
+    "simds": [
+      "0529"
+    ],
+    "owners": [
+      "zz-sol"
+    ],
+    "min_agave_versions": [
+      "v4.5.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": null
+  },
+  {
+    "key": "9zGxwrbGA4BUxBPYFiwHWqGLG1D5W48SrT9V5PRBqMtv",
+    "title": "SIMD-0565: Enable secp256r1 syscalls",
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0565-secp256r1-syscalls.md"
+    ],
+    "simds": [
+      "0565"
+    ],
+    "owners": [
+      "samkim-crypto"
+    ],
+    "min_agave_versions": [
+      "v4.5.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": null
+  },
+  {
+    "key": "D7AQ88Bo1vGMrnWubZUe66MGHPdfH6irbSSrcCDrxA8C",
+    "title": "SIMD-0690: Hash validation in Core BPF program migrations and upgrades",
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0690-hash-validation-in-program-upgrades.md"
+    ],
+    "simds": [
+      "0690"
+    ],
+    "owners": [
+      "buffalojoec"
+    ],
+    "min_agave_versions": [
+      "v4.5.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": null
+  },
+  {
+    "key": "7rRBtF8bufLcKdLQ4ZvGhtkSpxMXGs9EHSMavkkXAAqF",
+    "title": "SIMD-0567: CU-optimized ATA program",
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0567-cu-optimized-ata-program.md"
+    ],
+    "simds": [
+      "0567"
+    ],
+    "owners": [
+      "grod220"
+    ],
+    "min_agave_versions": [
+      "v4.5.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": null
+  },
+  {
+    "key": "4FHGMQnBFgEQWE9YVqPQq1gdNUNJGWUC2xkHRgaiQGx6",
+    "title": "SIMD-0437-4: Set lamports per byte to 1322",
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0437-incremental-rent-reduction.md"
+    ],
+    "simds": [
+      "0437"
+    ],
+    "owners": [
+      "brooksprumo"
+    ],
+    "min_agave_versions": [
+      "v4.5.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": null
+  },
+  {
+    "key": "CJytyQPpbdLUwqyDHdDYxWK4p8opzVd1mXS1gP5NZgAX",
+    "title": "SIMD-0607: Remove floating point from runtime inflation",
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0607-remove-runtime-float-ops.md"
+    ],
+    "simds": [
+      "0607"
+    ],
+    "owners": [
+      "apfitzge"
+    ],
+    "min_agave_versions": [
+      "v4.5.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": null
+  },
+  {
+    "key": "3jcLEDNBGKmoMcr92WadR7ZWKHqX52im2V7vRrrStz7v",
+    "title": "SIMD-0550: Double disinflation rate",
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0550-double-disinflation.md"
+    ],
+    "simds": [
+      "0550"
+    ],
+    "owners": [
+      "apfitzge"
+    ],
+    "min_agave_versions": [
+      "v4.5.0"
     ],
     "min_fd_versions": [
       "v26.11.0"
