@@ -2892,5 +2892,29 @@
     "comms_required": null,
     "mainnet_activation_epoch": null,
     "description": null
+  },
+  {
+    "key": "646WmqJeuJ8HTPyt7dZ6nVsYPGm2ZtF7gC6K9WWdFtMY",
+    "title": "SIMD-0685: Loader V3 Remove ExtendProgram",
+    "simd_link": [
+      "https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0685-loader-v3-remove-extend-program.md"
+    ],
+    "simds": [
+      "0685"
+    ],
+    "owners": [
+      "buffalojoec"
+    ],
+    "min_agave_versions": [
+      "v4.5.0"
+    ],
+    "min_fd_versions": [],
+    "min_jito_versions": [],
+    "planned_testnet_order": null,
+    "testnet_activation_epoch": null,
+    "devnet_activation_epoch": null,
+    "comms_required": null,
+    "mainnet_activation_epoch": null,
+    "description": null
   }
 ]
